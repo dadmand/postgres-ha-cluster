@@ -362,7 +362,7 @@ services:
   # Distributed Configuration Store – etcd (3 nodes for quorum)
   # -------------------------------------------------------------------------
   etcd1:
-    image: bitnami/etcd:3.5.9
+    image: bitnamilegacy/etcd:3.5.9
     hostname: etcd1
     networks: [pgnet]
     volumes:
@@ -393,7 +393,7 @@ services:
       retries: 3
 
   etcd2:
-    image: bitnami/etcd:3.5.9
+    image: bitnamilegacy/etcd:3.5.9
     hostname: etcd2
     networks: [pgnet]
     volumes:
@@ -424,7 +424,7 @@ services:
       retries: 3
 
   etcd3:
-    image: bitnami/etcd:3.5.9
+    image: bitnamilegacy/etcd:3.5.9
     hostname: etcd3
     networks: [pgnet]
     volumes:
